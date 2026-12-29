@@ -1,6 +1,6 @@
 # Folder structure
 
-A web app and its API in one monorepo (pnpm workspaces), each app split into cross-cutting core and one module per bounded context.
+A web app and its API in one monorepo (Turborepo on pnpm workspaces), each app split into cross-cutting core and one module per bounded context.
 
 ## Rule
 

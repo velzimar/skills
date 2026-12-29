@@ -1,7 +1,7 @@
 {
   "name": "velzimar",
-  "version": "1.1.0",
-  "description": "velzimar's agent skills and practices: scaffold a project's docs from the practices, note ideas for later, and ship docs-only changes with CI skipped.",
+  "version": "1.2.0",
+  "description": "velzimar's agent skills and practices: set up a new or existing project on the practices, note ideas for later, and ship docs-only changes with CI skipped.",
   "author": {
     "name": "velzimar",
     "url": "https://github.com/velzimar"

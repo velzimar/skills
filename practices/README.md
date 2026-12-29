@@ -1,6 +1,6 @@
 # Practices
 
-How velzimar's projects are run and built, one practice per file, each with the reason behind it. Written for agents to follow and for people to read. `/velzimar:setup-project` scaffolds a new repo from them.
+How velzimar's projects are run and built, one practice per file, each with the reason behind it. Written for agents to follow and for people to read. `/velzimar:setup-project` sets up a new or existing project on them.
 
 ## Dependency
 
@@ -12,7 +12,7 @@ The process practices run on the [mattpocock-skills](https://github.com/mattpoco
 
 ## Process
 
-Every project scaffolded by `/velzimar:setup-project` follows all of these.
+Every project set up by `/velzimar:setup-project` follows all of these.
 
 | Practice                    | In short                                                                           |
 | --------------------------- | ---------------------------------------------------------------------------------- |
@@ -25,7 +25,7 @@ Every project scaffolded by `/velzimar:setup-project` follows all of these.
 
 ## Code
 
-Chosen one by one: `/velzimar:setup-project` writes the chosen ones' rules into the new repo's `CODING_STANDARDS.md`. Each file's **Rule** section is the text that goes there.
+Chosen one by one: `/velzimar:setup-project` writes the chosen ones' rules into the new repo's `CODING_STANDARDS.md`. Each file's **Rule** section is the text that goes there. The rules are written for TypeScript; in another language the skill keeps their intent and restates them with that stack's tools.
 
 | Practice                                          | In short                                                                                  |
 | ------------------------------------------------- | ----------------------------------------------------------------------------------------- |

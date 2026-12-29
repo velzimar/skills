@@ -17,11 +17,11 @@ The skills then appear as `/velzimar:<skill>`. The phase flow the practices desc
 
 ## Skills
 
-| Skill                     | What it does                                                                                                                                                                                                                                 |
-| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `/velzimar:setup-project` | Scaffolds a new repo's `CLAUDE.md`, `CONTEXT.md`, `CODING_STANDARDS.md`, `docs/adr/`, `docs/phases/`, `docs/plan.md` and `docs/ideas.md` from the practices, asking which code practices to write into `CODING_STANDARDS.md`.                |
-| `/velzimar:idea`          | Appends an idea raised for later to the project's `ideas.md` (creating it if needed), after checking the roadmap and the existing ideas for overlap. Claude can also reach it on its own when you ask to note an idea.                       |
-| `/velzimar:ship-docs`     | Lands a docs-only change (Markdown, `docs/`, `.claude/`) on the default branch through a branch, a PR and a squash merge, all with `[skip ci]`, after running the formatter CI would. `--force` also ships comment-only edits in code files. |
+| Skill                     | What it does                                                                                                                                                                                                                                                                                                |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/velzimar:setup-project` | Sets up a new or existing project, in any language: writes its docs from the practices, brings its code to a common baseline as phase 0.5 on a local branch (Turborepo for JavaScript), and drafts phase 1.0. Asks one round of questions, then works alone; never pushes, merges or deploys without a yes. |
+| `/velzimar:idea`          | Appends an idea raised for later to the project's `ideas.md` (creating it if needed), after checking the roadmap and the existing ideas for overlap. Claude can also reach it on its own when you ask to note an idea.                                                                                      |
+| `/velzimar:ship-docs`     | Lands a docs-only change (Markdown, `docs/`, `.claude/`) on the default branch through a branch, a PR and a squash merge, all with `[skip ci]`, after running the formatter CI would. `--force` also ships comment-only edits in code files.                                                                |
 
 `setup-project` and `ship-docs` are invoked by name; Claude never runs them on its own. `ship-docs` needs a GitHub repo, the `gh` CLI signed in, and GitHub Actions for CI.
 
